@@ -1,0 +1,5 @@
+hostname,ip_address,device_type,status
+R1,192.168.1.1,Router,Online
+R2,192.168.1.2,Router,Offline
+SW1,192.168.1.3,Switch,Online
+SW2,192.168.1.4,Switch,Online
