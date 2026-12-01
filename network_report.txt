@@ -1,1 +1,9 @@
-Router1: OperationalRouter2: OperationalRouter3: OfflineRouter1: in use
+Network Monitoring report.
+R1 - 192.168.1.1 - Online.
+R2 - 192.168.1.2 - Online.
+R3 - 192.168.1.3 - Offline.
+Network Device Status Report.
+================================
+R1 - Online.
+R2 - Offline.
+SW1 - Online.
