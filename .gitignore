@@ -45,3 +45,8 @@ desktop.ini
 # Temporary files
 *.tmp
 *.bak
+
+# Generated project folders
+/logs/
+/reports/
+/backups/
