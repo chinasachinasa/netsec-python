@@ -50,3 +50,6 @@ desktop.ini
 /logs/
 /reports/
 /backups/
+
+# Generated P1 report
+failed_login_report.csv
