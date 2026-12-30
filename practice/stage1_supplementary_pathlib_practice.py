@@ -10,7 +10,7 @@ from pathlib import Path
 # resolve() gets its absolute path.
 # parent identifies the directory containing the script.
 
-project_folder = Path(__file__).resolve().parent
+project_folder = Path(__file__).resolve().parent.parent
 
 print("Project folder:", project_folder)
 print("Path type:", type(project_folder))

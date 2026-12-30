@@ -53,3 +53,8 @@ desktop.ini
 
 # Generated P1 report
 failed_login_report.csv
+
+# Generated practice reports
+/network_device_report.csv
+/online_network_devices.csv
+/network_report.txt

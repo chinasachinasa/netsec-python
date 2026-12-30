@@ -24,7 +24,7 @@ The goal is to develop practical Python skills that can be applied to network mo
 - Pytest
 - Git and GitHub
 - Cisco Packet Tracer
-- GNS3 (planned)
+- GNS3
 
 ## Security Practices
 
@@ -39,7 +39,37 @@ Security is a core requirement throughout this repository.
 
 ## Project Structure
 
-Projects and exercises will be added as the learning stages progress.
+```text
+netsec-python/
+|
+|-- practice/
+|   |-- stage0/
+|   |   |-- stage0_ssh_firstcode.py
+|   |
+|   |-- stage1_session*.py
+|   |-- stage1_dictionary_exercise.py
+|   |-- stage1_supplementary_*.py
+|
+|-- p1_practice.py
+|-- p2_practice.py
+|
+|-- test_device_status.py
+|-- test_p1_practice.py
+|-- test_p2_practice.py
+|
+|-- README.md
+|-- README_P1.md
+|-- README_P2.md
+|-- requirements.txt
+|-- .gitignore
+```
+
+### Main Projects
+
+- **P1:** Failed Login Counter
+- **P2:** Cisco Interface Output Parser
+
+The `practice/` directory contains the Stage 0 and Stage 1 learning exercises.
 
 ## Author
 
